@@ -1,0 +1,11 @@
+.env
+backups/
+# domyślne i pobrane elementy WordPressa (odtwarza je obraz Dockera), commitujemy tylko własny kod
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/plugins/akismet/
+wp-content/plugins/hello.php
+wp-content/themes/twenty*/
+wp-content/languages/
+.DS_Store
