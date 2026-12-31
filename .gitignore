@@ -1,11 +1,21 @@
 .env
+.env.*
+!.env.example
+# zrzuty bazy i kopie zapasowe mogą zawierać dane i hasła
 backups/
+*.sql
+*.sql.gz
 # domyślne i pobrane elementy WordPressa (odtwarza je obraz Dockera), commitujemy tylko własny kod
 wp-content/uploads/
 wp-content/upgrade/
 wp-content/cache/
 wp-content/plugins/akismet/
+# wtyczka pobrana ręcznie (wkładka do zajęć), nie nasz kod
+wp-content/plugins/woocommerce/
 wp-content/plugins/hello.php
+wp-content/plugins/limit-login-attempts-reloaded/
+wp-content/plugins/two-factor/
+wp-content/plugins/wpscan/
 wp-content/themes/twenty*/
 wp-content/languages/
 .DS_Store
