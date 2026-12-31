@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+Date: Thu, 31 Dec 2026 16:25:16 GMT
+Server: Apache/2.4.69 (Debian)
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'
+X-Powered-By: PHP/8.3.36
+Link: <http://localhost:8084/wp-json/>; rel="https://api.w.org/"
+Content-Type: text/html; charset=UTF-8
+
