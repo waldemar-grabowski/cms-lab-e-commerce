@@ -1,0 +1,76 @@
+{
+    "plugins": {
+        "limit-login-attempts-reloaded": {
+            "vulnerabilities": [],
+            "closed": false
+        },
+        "two-factor": {
+            "vulnerabilities": [],
+            "closed": false
+        },
+        "woocommerce": {
+            "vulnerabilities": [],
+            "closed": false
+        },
+        "wpscan": {
+            "vulnerabilities": [],
+            "closed": false
+        }
+    },
+    "themes": {
+        "twentytwentyfive": {
+            "vulnerabilities": [],
+            "closed": false
+        },
+        "twentytwentyfour": {
+            "vulnerabilities": [],
+            "closed": false
+        }
+    },
+    "wordpress": {
+        "7.2": {
+            "vulnerabilities": []
+        }
+    },
+    "security-checks": {
+        "database-exports": {
+            "vulnerabilities": []
+        },
+        "debuglog-files": {
+            "vulnerabilities": []
+        },
+        "https": {
+            "vulnerabilities": [
+                {
+                    "title": "The website does not seem to be using HTTPS (SSL/TLS) encryption for communications.",
+                    "severity": "high",
+                    "id": "https",
+                    "remediation_url": "https://wpscan.com/blog/wordpress-ssl-tls-https-encryption/"
+                }
+            ]
+        },
+        "secret-keys": {
+            "vulnerabilities": []
+        },
+        "version-control": {
+            "vulnerabilities": []
+        },
+        "weak-passwords": {
+            "vulnerabilities": [
+                {
+                    "title": "The admin user was found to have a weak password. The user's password should be updated immediately.",
+                    "severity": "high",
+                    "id": "weak-passwords",
+                    "remediation_url": "https://wpscan.com/blog/wpscan-brute-force/"
+                }
+            ]
+        },
+        "wpconfig-backups": {
+            "vulnerabilities": []
+        },
+        "xmlrpc-enabled": {
+            "vulnerabilities": []
+        }
+    },
+    "cache": 1798730051
+}
